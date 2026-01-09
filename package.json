@@ -1,0 +1,31 @@
+{
+  "name": "ajc-defpack-decoder",
+  "version": "1.0.0",
+  "description": "Animal Jam Classic defPack Decoder",
+  "main": "dist/main/main.js",
+  "type": "module",
+  "author": "glvckoma",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/glvckoma/AJC-defPack-Decoder.git"
+  },
+  "scripts": {
+    "compile": "tsc && npm run copy-renderer && npm run copy-preload",
+    "copy-renderer": "node scripts/copy-renderer.js",
+    "copy-preload": "node scripts/copy-preload.js",
+    "dev": "npm run compile && electron .",
+    "build": "npm run compile && electron-builder",
+    "publish": "npm run compile && electron-builder --publish always",
+    "start": "electron ."
+  },
+  "dependencies": {
+    "animaljam.js": "^1.0.32",
+    "node-fetch": "^3.3.2"
+  },
+  "devDependencies": {
+    "electron": "^28.0.0",
+    "typescript": "^5.7.0-dev.20240920",
+    "@types/node": "^20.12.7",
+    "electron-builder": "^24.9.1"
+  }
+}

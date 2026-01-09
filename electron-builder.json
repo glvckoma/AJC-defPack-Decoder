@@ -1,0 +1,31 @@
+{
+  "appId": "com.glvckoma.ajc-defpack-decoder",
+  "productName": "AJC defPack Decoder",
+  "directories": {
+    "output": "release"
+  },
+  "files": [
+    "dist/**/*",
+    "node_modules/**/*",
+    "package.json"
+  ],
+  "win": {
+    "target": [
+      {
+        "target": "nsis",
+        "arch": ["x64"]
+      }
+    ],
+    "icon": "build/icon.ico"
+  },
+  "nsis": {
+    "oneClick": false,
+    "allowToChangeInstallationDirectory": true
+  },
+  "publish": {
+    "provider": "github",
+    "owner": "glvckoma",
+    "repo": "AJC-defPack-Decoder"
+  }
+}
+
