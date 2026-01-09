@@ -25,7 +25,9 @@
   "publish": {
     "provider": "github",
     "owner": "glvckoma",
-    "repo": "AJC-defPack-Decoder"
+    "repo": "AJC-defPack-Decoder",
+    "releaseType": "release",
+    "vPrefixedTagName": true
   }
 }
 
